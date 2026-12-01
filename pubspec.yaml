@@ -34,6 +34,10 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  # Provider supplies a small, familiar ChangeNotifier-based MVVM binding.
+  provider: ^6.1.5
+  # HTTP client used by the National Weather Service data source.
+  http: ^1.5.0
 
 dev_dependencies:
   flutter_test:
