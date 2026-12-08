@@ -1,5 +1,5 @@
 name: final_project
-description: "A new Flutter project."
+description: "A Flutter recipe discovery app powered by TheMealDB."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -36,7 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   # Provider supplies a small, familiar ChangeNotifier-based MVVM binding.
   provider: ^6.1.5
-  # HTTP client used by the National Weather Service data source.
+  # HTTP client used by the TheMealDB data source.
   http: ^1.5.0
 
 dev_dependencies:
@@ -60,6 +60,9 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - lib/src/views/widgets/spaghetti_plate.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:
