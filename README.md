@@ -1,10 +1,16 @@
 # Dinder
 
-Dinder helps you decide what to eat. It presents a random recipe from TheMealDB as a swipeable card: swipe right to keep it, or left to see another. Tap a recipe to view its photo, ingredients, and instructions.
+Have you ever wanted to swipe on meals like youd swipe on a dating app? No? Me either! 
+
+Introducing Dinder. Thr functionality is simple and very similar to dating apps. It pulls a cache of random meals from the api, and then displays them. Until you swipe right on a meal, you get a new refreshed meal each time you swipe left. Tapping on the meal provides the ingeredients and instructions. 
 
 ## Screenshots
 
-_Add screenshots or a short GIF of the welcome screen, swipe flow, and recipe details here._
+![Home Screen](image.png)
+![In use](image-1.png)
+
+## Github Link
+https://github.com/beepbopbyron/cs1635_final
 
 ## Features
 
@@ -23,32 +29,10 @@ Dinder uses TheMealDB's public random meal endpoint:
 https://www.themealdb.com/api/json/v1/1/random.php
 ```
 
-The app currently uses TheMealDB's development key `1`. Review TheMealDB's current terms and API requirements before public distribution. Internet access is required to fetch meals and recipe photos.
+The app currently uses TheMealDB's development key `1`. Internet access is required to fetch meals and recipe photos.
 
 The Dinder logo includes a bundled spaghetti plate image from [Rawpixel](https://www.rawpixel.com/image/12160710/png-white-background).
 
-## Architecture
-
-The application follows MVVM with Provider for state binding. Repository access keeps HTTP and JSON parsing out of the widget tree.
-
-```text
-Views
-  MealPlannerScreen, RecipeDetailScreen, meal and loading widgets
-       | observe state and invoke commands
-       v
-ViewModel
-  MealPlannerViewModel
-  loading/error states, current meal, swipe decisions, queue and reset
-       | MealRepository interface
-       v
-Data source
-  TheMealDbRepository
-  HTTP request and API response mapping
-       |
-       v
-Model
-  Meal
-```
 
 ## Project structure
 
@@ -65,8 +49,7 @@ test/
   meal_planner_view_model_test.dart
 ```
 
-## Run locally
-
+## Run
 Requirements: Flutter and Dart versions compatible with the SDK constraint in `pubspec.yaml`.
 
 ```sh
@@ -82,6 +65,3 @@ The project includes three widget tests covering the welcome screen, loading a r
 flutter test
 ```
 
-## Demo
-
-_Add the 3–5 minute project demonstration video link here._
